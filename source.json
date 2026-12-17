@@ -2,5 +2,23 @@
   "name": "Mis Apps Personales",
   "identifier": "com.personal.npuellodev.apps",
   "subtitle": "Apps personales compiladas con GitHub Actions",
-  "apps": []
+  "apps": [
+    {
+      "name": "FitAI Coach",
+      "bundleIdentifier": "com.personal.fitaicoach",
+      "developerName": "npuellodev",
+      "subtitle": "Fitness + Fitbit + Google Gemini",
+      "localizedDescription": "App personal de ejercicio conectada a tu reloj Fitbit y Google Gemini IA.",
+      "tintColor": "#22D3EE",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "date": "2026-12-17",
+          "localizedDescription": "Automate AltStore release pipeline",
+          "downloadURL": "https://github.com/npuellodev/my-altstore-source/releases/download/fit-ai-coach-v1.0.2/FitAICoach-v1.0.2.ipa",
+          "size": 11165226
+        }
+      ]
+    }
+  ]
 }
