@@ -8,6 +8,7 @@
       "bundleIdentifier": "com.personal.fitaicoach",
       "developerName": "npuellodev",
       "subtitle": "Fitness + Fitbit + Google Gemini",
+      "iconURL": "https://raw.githubusercontent.com/npuellodev/my-altstore-source/main/icons/fit-ai-coach.png",
       "localizedDescription": "App personal de ejercicio conectada a tu reloj Fitbit y Google Gemini IA.",
       "tintColor": "#22D3EE",
       "versions": [
