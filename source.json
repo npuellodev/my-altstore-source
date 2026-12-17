@@ -13,7 +13,8 @@
       "tintColor": "#22D3EE",
       "versions": [
         {
-          "version": "1.0.2",
+          "version": "1.0.0",
+          "buildVersion": "1",
           "date": "2026-12-17",
           "localizedDescription": "Automate AltStore release pipeline",
           "downloadURL": "https://github.com/npuellodev/my-altstore-source/releases/download/fit-ai-coach-v1.0.2/FitAICoach-v1.0.2.ipa",
