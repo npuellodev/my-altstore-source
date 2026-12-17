@@ -1,0 +1,6 @@
+{
+  "name": "Mis Apps Personales",
+  "identifier": "com.personal.npuellodev.apps",
+  "subtitle": "Apps personales compiladas con GitHub Actions",
+  "apps": []
+}
